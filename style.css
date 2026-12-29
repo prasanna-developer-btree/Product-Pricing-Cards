@@ -1,0 +1,259 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #10152d, #202c52, #10152d);
+    color: white;
+    min-height: 100vh;
+}
+
+.pricing-section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.heading .tag {
+    color: #69e5ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.heading h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.heading p {
+    color: #b5c1d9;
+}
+
+.billing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 35px 0 55px;
+    font-size: 14px;
+}
+
+.billing span {
+    color: #9ba9c5;
+}
+
+.billing span.active {
+    color: white;
+    font-weight: 700;
+}
+
+.discount {
+    background: #173f45;
+    color: #5fffd1 !important;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+/* Toggle Switch */
+
+.switch {
+    position: relative;
+    width: 55px;
+    height: 28px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+    background: #53617e;
+    border-radius: 30px;
+    transition: 0.4s;
+}
+
+.slider:before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 4px;
+    bottom: 4px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+.switch input:checked + .slider {
+    background: #00c9a7;
+}
+
+.switch input:checked + .slider:before {
+    transform: translateX(27px);
+}
+
+/* Pricing Cards */
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 28px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.card {
+    position: relative;
+    width: 320px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 18px;
+    padding: 35px 28px;
+    text-align: left;
+    overflow: hidden;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease,
+                border-color 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-14px) scale(1.02);
+    border-color: #00d9ff;
+    box-shadow: 0 20px 45px rgba(0, 217, 255, 0.2);
+}
+
+.popular {
+    border: 2px solid #00d9ff;
+}
+
+.card h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #aebbd2;
+    font-size: 13px;
+}
+
+.price {
+    display: flex;
+    align-items: baseline;
+    margin: 28px 0 5px;
+}
+
+.currency {
+    font-size: 22px;
+}
+
+.amount {
+    font-size: 48px;
+    font-weight: 700;
+    transition: opacity 0.2s;
+}
+
+.period {
+    font-size: 13px;
+    color: #aebbd2;
+}
+
+.subtext {
+    font-size: 11px;
+    color: #8fa2c2;
+    margin-bottom: 25px;
+}
+
+.plan-btn {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #00d9ff;
+    background: transparent;
+    color: white;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plan-btn:hover,
+.plan-btn.primary {
+    background: linear-gradient(90deg, #00c9ff, #00e5b0);
+    color: #10152d;
+    border-color: transparent;
+}
+
+.plan-btn:hover {
+    transform: scale(1.04);
+}
+
+.card h4 {
+    margin: 28px 0 15px;
+    font-size: 14px;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card li {
+    color: #c2cee2;
+    font-size: 13px;
+    margin: 13px 0;
+}
+
+/* Ribbon Badges */
+
+.ribbon {
+    position: absolute;
+    top: 18px;
+    right: -34px;
+    width: 140px;
+    text-align: center;
+    background: #00cfff;
+    color: #10152d;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 7px;
+    transform: rotate(45deg);
+}
+
+.best-ribbon {
+    background: #ffbd59;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .heading h1 {
+        font-size: 28px;
+    }
+
+    .pricing-container {
+        align-items: center;
+    }
+
+    .card {
+        width: min(100%, 380px);
+    }
+
+    .billing {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+}
